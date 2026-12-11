@@ -1,1 +1,2 @@
-# MSC_Nastran_Solving_Error107
+Sol. During mesh verification, it was found that collapsed or distorted 3D CHEXA elements were being generated along the triangular edge corners. 
+To prevent element quality issues and improve geometric conformity, these regions were remeshed using CPENTA (6-node pentahedral) elements.
